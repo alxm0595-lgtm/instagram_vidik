@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: inherit;
+    font-family: 'Inter', 'Roboto', Arial, sans-serif; 
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin: 20vh auto 0;
+    padding: 0 20px;
+}
+
+.showcase-left {
+    max-width: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.showcase-left img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.showcase-right {
+    flex: 0 0 350px;
+    padding: 20px 0;
+}
+
+input {
+    display: flex;
+    width: 300px;
+    padding: 10px;
+    margin: 8px 0;
+    flex-direction: row;
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+
+.kirish {
+    background-color: rgb(55, 135, 255);
+    color: #fff;
+    padding: 8px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+}
+
+.kirish:active {
+    transform: scale(0.95);
+}
+
+.facebook {
+    width: 25px;
+    height: 25px;
+}
+
+.facebook-silkasi {
+    color: rgb(55, 135, 255);
+}
+
+.faysbook {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-left: 50px;
+    width: 300px;
+}
+
+.p {
+    margin-top: 50px;
+    display: flex;
+    gap: 5px;
+    width: 500px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    max-width: 300px;
+}
+.divider .line {
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+    margin: 0 10px;
+}
+.divider span {
+    color: #888;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.registratsiya {
+    color: rgb(0, 44, 203);
+}
+
+.facebook-tochkasi {
+    width: 250px;
+    margin-left: 0px;
+    
+}
+
+.parol {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    margin-left: 100px;
+}
+
+ul {
+    display: flex;
+    max-width: 100%;
+    justify-content: center;
+    gap: 20px;
+}
+
+ul >a {
+    font-size: 11px;
+    display: flex;
+    margin-top: 10%;
+    color: #888;
+}
+
+.bottom {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    margin-top: 50px;
+    color: #888;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden; /* Gorizontal scrollni oldini olish */
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 20px;
+        margin: 10vh auto 0;
+        padding: 0 15px;
+        max-width: 100vw; /* Ekran kengligidan oshmasligi uchun */
+        overflow-x: hidden;
+    }
+
+    .showcase-left {
+        max-width: min(300px, 90vw); /* Ekran kengligiga moslash */
+        order: 2;
+    }
+
+    .showcase-left img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .showcase-right {
+        flex: 1;
+        padding: 20px 0;
+        order: 1;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    input {
+        width: 100%;
+        max-width: min(300px, 85vw); /* Ekran kengligiga mos */
+        margin: 8px auto;
+        box-sizing: border-box;
+    }
+
+    .kirish {
+        width: 100%;
+        max-width: min(300px, 85vw);
+        margin: 8px auto 20px;
+        box-sizing: border-box;
+    }
+
+    .facebook-tochkasi {
+        width: 100%;
+        max-width: min(300px, 85vw);
+        margin: 0 auto;
+    }
+
+    .faysbook {
+        margin-left: 0;
+        width: 100%;
+        max-width: min(300px, 85vw);
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .p {
+        width: 100%;
+        max-width: 90vw;
+        justify-content: center;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        overflow-x: hidden;
+    }
+
+    .parol {
+        margin-left: 0;
+        justify-content: center;
+        margin-top: 10px;
+        flex-wrap: wrap;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+        max-width: 95vw;
+        overflow-x: hidden;
+    }
+
+    ul > a {
+        font-size: 10px;
+        margin-top: 5px;
+        word-break: break-word;
+        text-align: center;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        margin-top: 20px;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    footer {
+        max-width: 100vw;
+        overflow-x: hidden;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .container {
+        gap: 15px;
+        margin: 5vh auto 0;
+        padding: 0 10px;
+    }
+
+    .showcase-left {
+        max-width: min(250px, 85vw);
+    }
+
+    .showcase-right {
+        padding: 15px 0;
+    }
+
+    input {
+        padding: 12px;
+        font-size: 16px; /* Prevent zoom on iOS */
+        max-width: min(280px, 90vw);
+    }
+
+    .kirish {
+        padding: 12px;
+        font-size: 16px;
+        max-width: min(280px, 90vw);
+    }
+
+    ul > a {
+        font-size: 9px;
+    }
+
+    .bottom select {
+        font-size: 14px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 320px) {
+    .container {
+        padding: 0 5px;
+    }
+
+    .showcase-left {
+        max-width: min(200px, 90vw);
+    }
+
+    input {
+        padding: 10px;
+        font-size: 14px;
+        max-width: min(260px, 95vw);
+    }
+
+    .kirish {
+        padding: 10px;
+        font-size: 14px;
+        max-width: min(260px, 95vw);
+    }
+
+    ul > a {
+        font-size: 8px;
+    }
+}
